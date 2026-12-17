@@ -67,4 +67,4 @@ Las fotografías y demás recursos de terceros no se incluyen en esta autorizaci
 
 ---
 
-Proyecto de desarrollo web con fines educativos.
+Proyecto de desarrollo web con fines educativos. Desarrollado 2023
